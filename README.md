@@ -1,5 +1,7 @@
-Twitter US Airline Sentiment Analysis: Negative vs. Non-Negative Classification
-🛫 Project Overview
-This repository details a comprehensive Natural Language Processing (NLP) project focused on analyzing customer sentiment toward major U.S. airlines using social media data. The primary objective is to build a robust machine learning pipeline capable of performing binary sentiment classification, distinguishing between Negative and Non-Negative feedback.
+<h1 align="center">✈️ Twitter US Airline Sentiment Analysis</h1> <h3 align="center">Negative vs. Non-Negative Classification using Contextual Transformers</h3>
 
-The analysis employs advanced text preprocessing techniques tailored for noisy social media data (tweets) and leverages state-of-the-art contextual embedding models to achieve high accuracy and actionable insights for customer service improvement.
+<p align="left"> This repository details a comprehensive Natural Language Processing (NLP) project focused on analyzing customer sentiment toward major U.S. airlines using social media data. The primary objective is to build a robust machine learning pipeline capable of performing <b>binary sentiment classification</b>, distinguishing between <b>Negative</b> and <b>Non-Negative</b> feedback. </p>
+
+<h3 align="left">🎯 Goal</h3> <ul> <li>To develop a fully operational pipeline for data preparation, feature engineering, and classification of airline customer feedback.</li> <li>To provide a high-performing model that accurately classifies tweets into one of two categories: <b>Negative (Class 1)</b> and <b>Non-Negative (Class 0)</b>.</li> </ul>
+
+<h3 align="left">📊 Dataset: Twitter US Airline Sentiment</h3> <p align="left"> The analysis is built upon the industry-standard Twitter US Airline Sentiment Dataset , scraped from Twitter in February 2015. </p> <ul> <li><b>Source:</b> Crowdflower's Data for Everyone library.</li> <li><b>Volume:</b> 14,640 unique tweets .</li> <li><b>Airlines Covered:</b> United Airlines, US Airways, American Airlines, Southwest Airlines, Delta Air Lines, and JetBlue Airways (among others).</li> <li><b>Original Labels:</b> Positive, Neutral, and Negative.</li> <li><b>License:</b> CC BY-NC-SA 4.0 .</li> </ul>
